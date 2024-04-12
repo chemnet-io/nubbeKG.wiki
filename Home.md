@@ -1,4 +1,4 @@
-# delete nubbe table from postgres
+# Table dropped from the original nubbe from postgres
 
 ```
 drop  table valor_projeto ;
