@@ -99,4 +99,6 @@ drop table pessoa ;
 drop table substancia_ent_pesq ;
 drop table entidade_pesquisa ;
 drop table ent_pesq_instituicao ;
+drop table substancia_espectros ;
+drop table substancia_estr_quim ;
 ```
